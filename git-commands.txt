@@ -12,3 +12,10 @@ git push
 
 
 git branch
+
+
+git submodule update --init --recursive
+git submodule update --remote --merge themes/hugo-book
+
+
+git remote set-url origin https://<username>:<github-token>@github.com/knx-apps/knx-apps.github.io.git
